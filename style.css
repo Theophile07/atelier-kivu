@@ -310,7 +310,6 @@ footer p{
         display: flex;
         flex-direction: column;
         gap: 20px;
-        position: sticky;
     }
      .contact a{
         display: inline-block;
